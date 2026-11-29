@@ -1,8 +1,10 @@
 # Quantifying the Cost of Content-Blindness in LLM Inference Scheduling
 
-Accepted at **ICCCIoT-2026**, Track 4 (Blockchain, Cloud
-Computing and Big Data Analytics), 24-25 September 2026. Paper:
-`paper/main.pdf` (6 pages, IEEE conference format, camera-ready).
+**Best Paper Award** at **ICCCIoT-2026** (IEEE Madras Section), Track 4
+(Blockchain, Cloud Computing and Big Data Analytics), presented
+24-25 September 2026 ([certificate](https://drive.google.com/file/d/1O0J9HkHXKLQDPj_sdgcNP1OlmjQi2Sgo/view)).
+IEEE proceedings publication is pending. Paper: `paper/main.pdf`
+(6 pages, IEEE conference format, camera-ready).
 
 Authors: Kevin Andrew A, Kavita Sri. Project page: https://www.kevinandrew.tech/research/content-blind-scheduling
 
